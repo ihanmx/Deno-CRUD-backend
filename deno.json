@@ -1,0 +1,13 @@
+{
+  "env": ".env",
+  "tasks": {
+    "dev": "deno run --allow-net --allow-env --allow-read --watch app.ts",
+    "start": "deno run --allow-net --allow-env --allow-read app.ts"
+  },
+  "imports": {
+    "@oak/oak": "jsr:@oak/oak@^17.2.0",
+    "cors": "npm:cors@^2.8.6",
+    "mongoose": "npm:mongoose@^9.4.1",
+    "std/http/server": "https://deno.land/std@0.177.0/http/server.ts"
+  }
+}
